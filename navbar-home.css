@@ -1,0 +1,139 @@
+.navbar {
+  background: #0a1f44;
+  color: #fff;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.7;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(120deg, #f7f9ff 0%, #eef3ff 45%, #dce7ff 100%);
+  border-bottom: 1px solid #e2e9f7;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 50px;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  padding: 80px 40px;
+  min-height: 520px;
+}
+
+.hero-copy h2 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0a1f44;
+  margin-bottom: 10px;
+}
+
+.hero-copy p {
+  font-size: 18px;
+  max-width: 650px;
+  margin: 15px 0;
+  color: #333;
+}
+
+.hero-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-media img {
+  width: 100%;
+  max-width: 620px;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(10, 31, 68, 0.25);
+  display: block;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 80px 30px;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  background: #fff;
+  width: 300px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(10,31,68,0.12);
+  text-align: center;
+}
+
+.feature-box h3 {
+  color: #0a1f44;
+  font-size: 20px;
+}
+
+.feature-box p {
+  color: #333;
+  margin-top: 10px;
+}
+
+.home-footer {
+  background: #0a1f44;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+  font-size: 14px;
+}
+
+.home-footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 14px 16px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+  }
+
+  .hero-grid {
+    padding: 60px 22px;
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+}
